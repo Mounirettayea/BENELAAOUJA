@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Centre Dentaire Ben El Aaouja – Dr. Jawad. Soins dentaires, esthétique et prise de rendez-vous.">
+<title>Centre Dentaire Ben El Aaouja | Dr. Jawad</title>
+<style>
+:root{--ink:#171717;--gold:#c6a45b;--cream:#f7f5f0;--muted:#777;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.top{background:#151515;color:#eee;text-align:center;padding:9px 16px;font-size:13px}.top a{color:#e2c47d}
+header{position:sticky;top:0;z-index:10;background:#fffdf9ee;backdrop-filter:blur(12px);border-bottom:1px solid #eee}
+.nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:44px;height:44px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:22px}.brand strong{display:block;font-family:Georgia,serif;font-size:17px;letter-spacing:.3px}.brand small{color:#8b7545;letter-spacing:2px;font-size:9px}
+.links{display:flex;gap:25px;align-items:center;font-size:13px}.links a:hover{color:#a88742}.btn{border:0;background:var(--gold);color:#171717;padding:13px 19px;font-weight:700;cursor:pointer;display:inline-block}.btn.dark{background:#171717;color:#fff}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--ink)}
+.hero{background:linear-gradient(90deg,#141414ed 0%,#141414c9 47%,#14141430 100%),url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:610px;color:#fff;display:flex;align-items:center}
+.hero-inner{max-width:1180px;margin:auto;padding:90px 22px;width:100%}.eyebrow{color:#e0c17a;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:700}.hero h1{font:500 clamp(38px,5vw,66px)/1.08 Georgia,serif;max-width:660px;margin:22px 0}.hero p{max-width:520px;color:#e1e1e1;line-height:1.8;margin-bottom:30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:82px 22px}.wrap{max-width:1120px;margin:auto}.heading{text-align:center;max-width:680px;margin:0 auto 42px}.heading .eyebrow{color:#a88742}.heading h2{font:500 clamp(30px,4vw,43px) Georgia,serif;margin:13px 0}.heading p{color:var(--muted);line-height:1.7}
+.services{background:var(--cream)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;padding:28px;border:1px solid #eee;min-height:190px}.service .num{color:var(--gold);font:24px Georgia}.service h3{font:22px Georgia;margin:18px 0 9px}.service p{color:var(--muted);line-height:1.65;font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about img{width:100%;height:420px;object-fit:cover}.about h2{font:500 42px Georgia;margin:14px 0}.about p{color:var(--muted);line-height:1.8}.ticks{padding:0;list-style:none;line-height:2.3}.ticks li:before{content:"✦";color:var(--gold);margin-right:10px}
+.gallery{background:#171717;color:#fff}.gallery .heading p{color:#bbb}.photos{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px}.photos img{width:100%;height:240px;object-fit:cover}.photos img:first-child{height:492px;grid-row:span 2}
+.booking{background:var(--cream)}.booking-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.booking-info{background:#171717;color:#fff;padding:32px}.booking-info h3{font:30px Georgia}.booking-info p{color:#ccc;line-height:1.7}.form{background:#fff;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.form label{font-size:12px;color:#555}.form input,.form select,.form textarea{width:100%;padding:13px;border:1px solid #ddd;margin-top:7px;background:#fff}.form .full{grid-column:1/-1}.form textarea{min-height:90px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}.map{width:100%;height:330px;border:0}.contact p{color:var(--muted);line-height:1.8}
+footer{background:#111;color:#ddd;padding:35px 22px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}.foot span{color:#c6a45b}
+.float{position:fixed;right:20px;bottom:20px;background:#1eaa60;color:#fff;padding:14px 18px;border-radius:40px;z-index:20;box-shadow:0 6px 24px #0003;font-weight:700}
+.admin-trigger{position:fixed;left:12px;bottom:12px;background:#222;color:#fff;border:1px solid #555;padding:8px 11px;font-size:11px;opacity:.55;cursor:pointer}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:40;align-items:center;justify-content:center;padding:18px}.panel{background:#fff;width:min(720px,100%);max-height:90vh;overflow:auto;padding:26px}.panel-head{display:flex;justify-content:space-between;align-items:center}.panel input{padding:10px;border:1px solid #ddd}.admin-list{border-top:1px solid #eee;padding:12px 0;display:flex;justify-content:space-between;gap:10px}
+@media(max-width:800px){.links{display:none}.grid{grid-template-columns:1fr 1fr}.about,.booking-layout,.contact{grid-template-columns:1fr}.photos{grid-template-columns:1fr 1fr}.photos img:first-child{height:240px;grid-row:auto}.hero{min-height:560px}}
+@media(max-width:520px){section{padding:60px 18px}.grid{grid-template-columns:1fr}.form{grid-template-columns:1fr;padding:20px}.form .full{grid-column:auto}.brand strong{font-size:14px}.hero-inner{padding:70px 20px}}
+</style>
+</head>
+<body>
+<div class="top">Pour vos rendez-vous : <a href="https://wa.me/212662609371">+212 662 609 371</a></div>
+<header><nav class="nav">
+<a class="brand" href="#"><span class="mark">D</span><span><strong>Centre Dentaire Ben El Aaouja</strong><small>DR. JAWAD · CENTRE DENTAIRE</small></span></a>
+<div class="links"><a href="#accueil">Accueil</a><a href="#apropos">Le centre</a><a href="#services">Nos soins</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#rendezvous">Prendre rendez-vous</a>
+</nav></header>
+<main>
+<section class="hero" id="accueil"><div class="hero-inner">
+<div class="eyebrow">Votre sourire, notre priorité</div>
+<h1>Un sourire sain commence par un bon soin.</h1>
+<p>Bienvenue au Centre Dentaire Ben El Aaouja. Le Dr. Jawad et son équipe vous accueillent dans un cadre professionnel, avec une approche attentive et personnalisée.</p>
+<div class="hero-actions"><a class="btn" href="#rendezvous">Prendre rendez-vous</a><a class="btn outline" style="color:#fff;border-color:#d9bd7d" href="#services">Découvrir nos soins</a></div>
+</div></section>
+<section id="apropos"><div class="wrap about">
+<img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=85" alt="Cabinet dentaire moderne">
+<div><div class="eyebrow">Centre Dentaire Ben El Aaouja</div><h2>Des soins attentifs, dans un cadre accueillant.</h2><p>Notre objectif est de vous accompagner à chaque étape de votre santé bucco-dentaire. Nous prenons le temps d'écouter vos besoins et de vous expliquer les options de traitement.</p><ul class="ticks"><li>Accueil et suivi personnalisés</li><li>Conseils de prévention</li><li>Prise de rendez-vous simple</li></ul><a class="btn dark" href="#rendezvous">Nous contacter</a></div>
+</div></section>
+<section class="services" id="services"><div class="wrap"><div class="heading"><div class="eyebrow">Nos spécialités</div><h2>Des soins pour chaque sourire</h2><p>Une prise en charge adaptée à vos besoins. Les actes proposés sont à confirmer directement auprès du centre.</p></div>
+<div class="grid">
+<article class="service"><div class="num">01</div><h3>Soins dentaires</h3><p>Prévention, diagnostic et traitements des problèmes dentaires courants.</p></article>
+<article class="service"><div class="num">02</div><h3>Esthétique dentaire</h3><p>Des solutions pour prendre soin de l'apparence et de l'harmonie du sourire.</p></article>
+<article class="service"><div class="num">03</div><h3>Détartrage</h3><p>Hygiène bucco-dentaire et conseils pour préserver la santé des dents.</p></article>
+<article class="service"><div class="num">04</div><h3>Orthodontie</h3><p>Évaluation des besoins d'alignement dentaire et orientation adaptée.</p></article>
+<article class="service"><div class="num">05</div><h3>Prothèses dentaires</h3><p>Étude des solutions de restauration selon votre situation clinique.</p></article>
+<article class="service"><div class="num">06</div><h3>Urgences dentaires</h3><p>Contactez le centre pour connaître les disponibilités en cas d'urgence.</p></article>
+</div></div></section>
+<section class="gallery" id="galerie"><div class="wrap"><div class="heading"><div class="eyebrow">Notre environnement</div><h2>Un espace pensé pour votre confort</h2><p>Galerie provisoire : remplacez ces photos par les images réelles du cabinet.</p></div>
+<div class="photos"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=900&q=80" alt="Soin dentaire"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=700&q=80" alt="Équipement dentaire"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80" alt="Cabinet"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=700&q=80" alt="Consultation"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=700&q=80" alt="Sourire"></div>
+</div></section>
+<section class="booking" id="rendezvous"><div class="wrap"><div class="heading"><div class="eyebrow">À votre écoute</div><h2>Demandez votre rendez-vous</h2><p>Remplissez le formulaire. Votre demande sera préparée dans WhatsApp pour confirmation par le cabinet.</p></div>
+<div class="booking-layout"><div class="booking-info"><div class="eyebrow">Contact direct</div><h3>Parlons de votre sourire.</h3><p>Appelez-nous ou envoyez votre demande sur WhatsApp. Le rendez-vous n'est confirmé qu'après réponse du cabinet.</p><p>WhatsApp<br><strong>+212 662 609 371</strong></p><a class="btn" href="https://wa.me/212662609371">Ouvrir WhatsApp</a></div>
+<form class="form" id="bookingForm">
+<label>Nom complet<input name="name" required placeholder="Votre nom"></label><label>Téléphone<input name="phone" required placeholder="Votre numéro"></label>
+<label>Date souhaitée<input name="date" type="date" required></label><label>Heure souhaitée<select name="time"><option>Matin</option><option>Après-midi</option><option>À convenir</option></select></label>
+<label class="full">Motif de consultation<textarea name="reason" placeholder="Décrivez brièvement votre demande"></textarea></label>
+<button class="btn dark full" type="submit">Envoyer la demande sur WhatsApp</button>
+</form></div></div></section>
+<section id="contact"><div class="wrap"><div class="heading"><div class="eyebrow">Nous trouver</div><h2>Contact & accès</h2><p>Adresse exacte et emplacement Google Maps à compléter.</p></div>
+<div class="contact"><div><h3>Centre Dentaire Ben El Aaouja</h3><p><strong>Dr. Jawad</strong><br>WhatsApp : +212 662 609 371<br>Adresse : à renseigner</p><a class="btn" href="https://wa.me/212662609371">Contacter le centre</a></div><iframe class="map" loading="lazy" src="https://www.google.com/maps?q=Safi%20Morocco&output=embed" title="Carte Google Maps"></iframe></div></div></section>
+</main>
+<footer><div class="foot"><div>© <span>Centre Dentaire Ben El Aaouja</span> · Dr. Jawad</div><div>Un sourire en toute confiance.</div></div></footer>
+<a class="float" href="https://wa.me/212662609371">WhatsApp</a>
+<button class="admin-trigger" id="adminOpen">Admin</button>
+<div class="modal" id="adminModal"><div class="panel"><div class="panel-head"><h2>Administration</h2><button id="adminClose" class="btn dark">Fermer</button></div>
+<p>Mode démonstration : les demandes enregistrées sur cet appareil seulement.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><input id="adminPass" type="password" placeholder="Code admin (demo: 1234)"><button id="adminLogin" class="btn">Connexion</button></div>
+<div id="adminContent" hidden><h3>Demandes reçues sur cet appareil</h3><div id="requests"></div><p><small>Pour une vraie administration sécurisée et partagée, connecter une base de données et une authentification.</small></p></div>
+</div></div>
+<script>
+const WA='212662609371';
+document.getElementById('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();const d=Object.fromEntries(new FormData(e.target).entries());
+ const items=JSON.parse(localStorage.getItem('dentalRequests')||'[]');items.unshift({...d,created:new Date().toISOString()});localStorage.setItem('dentalRequests',JSON.stringify(items));
+ const msg=`Bonjour, je souhaite demander un rendez-vous.%0A Nom: ${encodeURIComponent(d.name)}%0A Téléphone: ${encodeURIComponent(d.phone)}%0A Date: ${encodeURIComponent(d.date)}%0A Disponibilité: ${encodeURIComponent(d.time)}%0A Motif: ${encodeURIComponent(d.reason||'Non précisé')}`;
+ window.open(`https://wa.me/${WA}?text=${msg}`,'_blank');
+});
+const modal=document.getElementById('adminModal');document.getElementById('adminOpen').onclick=()=>modal.style.display='flex';document.getElementById('adminClose').onclick=()=>modal.style.display='none';
+document.getElementById('adminLogin').onclick=()=>{if(document.getElementById('adminPass').value!=='1234'){alert('Code incorrect');return}document.getElementById('adminContent').hidden=false;const list=JSON.parse(localStorage.getItem('dentalRequests')||'[]');document.getElementById('requests').innerHTML=list.length?list.map(x=>`<div class="admin-list"><span><b>${x.name}</b><br>${x.date} · ${x.time}<br>${x.phone}<br>${x.reason||''}</span></div>`).join(''):'Aucune demande pour le moment.'};
+</script>
+</body></html>
